@@ -97,3 +97,15 @@ test('an active coach\'s-decision row with placeholder minutes and stats is a 0-
   player.stats[group.labels.indexOf('MIN')] = '';
   assert.throws(parse, /invalid minutes/);
 });
+
+test('an inactive row with placeholder minutes, zero stats and no reason is a DNP', () => {
+  const copy = structuredClone(summary);
+  copy.boxscore.players = [copy.boxscore.players[0]];
+  const group = copy.boxscore.players[0].statistics[0];
+  group.athletes.push({ active: false, athlete: { id: 'example', displayName: 'Sample Inactive' }, starter: false,
+    didNotPlay: false, stats: group.labels.map((label) => label === 'MIN' ? '--' : ['FG', '3PT', 'FT'].includes(label) ? '0-0' : '0') });
+  const rows = parseBoxScore(copy, { date: '2026-01-15', standardCode: map });
+  assert.equal(rows.at(-1).didNotPlay, true);
+  assert.equal(rows.at(-1).min, null);
+  assert.deepEqual(rows[0].teamContext, parseBoxScore(summary, { date: '2026-01-15', standardCode: map })[0].teamContext);
+});
