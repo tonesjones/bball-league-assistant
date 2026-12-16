@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "fetchedAt": "2026-10-20T05:24:12.213Z",
+  "fetchedAt": "2026-12-09T13:20:23.418Z",
   "games": [
     {
       "espnEventId": "401909088",
@@ -1924,9 +1924,15 @@
     },
     {
       "espnEventId": "401910085",
-      "date": "2026-12-03",
+      "date": "2026-12-02",
       "home": "ATL",
       "away": "IND"
+    },
+    {
+      "espnEventId": "401910088",
+      "date": "2026-12-02",
+      "home": "SAS",
+      "away": "TOR"
     },
     {
       "espnEventId": "401910086",
@@ -1941,16 +1947,190 @@
       "away": "CLE"
     },
     {
-      "espnEventId": "401910088",
-      "date": "2026-12-03",
-      "home": "SAS",
-      "away": "TOR"
-    },
-    {
       "espnEventId": "401910089",
       "date": "2026-12-03",
       "home": "POR",
       "away": "UTA"
+    },
+    {
+      "espnEventId": "401909450",
+      "date": "2026-12-04",
+      "home": "ATL",
+      "away": "PHI"
+    },
+    {
+      "espnEventId": "401909451",
+      "date": "2026-12-04",
+      "home": "DAL",
+      "away": "SAS"
+    },
+    {
+      "espnEventId": "401909452",
+      "date": "2026-12-05",
+      "home": "DET",
+      "away": "BOS"
+    },
+    {
+      "espnEventId": "401909453",
+      "date": "2026-12-05",
+      "home": "POR",
+      "away": "MEM"
+    },
+    {
+      "espnEventId": "401937096",
+      "date": "2026-12-06",
+      "home": "HOU",
+      "away": "PHX"
+    },
+    {
+      "espnEventId": "401937097",
+      "date": "2026-12-06",
+      "home": "UTA",
+      "away": "MIL"
+    },
+    {
+      "espnEventId": "401937098",
+      "date": "2026-12-06",
+      "home": "CLE",
+      "away": "ORL"
+    },
+    {
+      "espnEventId": "401937099",
+      "date": "2026-12-06",
+      "home": "NYK",
+      "away": "WAS"
+    },
+    {
+      "espnEventId": "401937100",
+      "date": "2026-12-06",
+      "home": "MIN",
+      "away": "LAC"
+    },
+    {
+      "espnEventId": "401937101",
+      "date": "2026-12-06",
+      "home": "OKC",
+      "away": "LAL"
+    },
+    {
+      "espnEventId": "401937102",
+      "date": "2026-12-06",
+      "home": "DEN",
+      "away": "SAC"
+    },
+    {
+      "espnEventId": "401937103",
+      "date": "2026-12-07",
+      "home": "IND",
+      "away": "MIA"
+    },
+    {
+      "espnEventId": "401937104",
+      "date": "2026-12-07",
+      "home": "TOR",
+      "away": "CHA"
+    },
+    {
+      "espnEventId": "401937105",
+      "date": "2026-12-07",
+      "home": "CHI",
+      "away": "BKN"
+    },
+    {
+      "espnEventId": "401937106",
+      "date": "2026-12-07",
+      "home": "NOP",
+      "away": "GSW"
+    },
+    {
+      "espnEventId": "401937079",
+      "date": "2026-12-08",
+      "home": "ATL",
+      "away": "BOS"
+    },
+    {
+      "espnEventId": "401937080",
+      "date": "2026-12-08",
+      "home": "MEM",
+      "away": "SAS"
+    },
+    {
+      "espnEventId": "401937107",
+      "date": "2026-12-10",
+      "home": "CHA",
+      "away": "NYK"
+    },
+    {
+      "espnEventId": "401937108",
+      "date": "2026-12-10",
+      "home": "ORL",
+      "away": "CHI"
+    },
+    {
+      "espnEventId": "401937109",
+      "date": "2026-12-10",
+      "home": "WAS",
+      "away": "IND"
+    },
+    {
+      "espnEventId": "401937110",
+      "date": "2026-12-10",
+      "home": "BKN",
+      "away": "NOP"
+    },
+    {
+      "espnEventId": "401937111",
+      "date": "2026-12-10",
+      "home": "MIA",
+      "away": "CLE"
+    },
+    {
+      "espnEventId": "401937112",
+      "date": "2026-12-10",
+      "home": "MIL",
+      "away": "TOR"
+    },
+    {
+      "espnEventId": "401937113",
+      "date": "2026-12-10",
+      "home": "PHX",
+      "away": "OKC"
+    },
+    {
+      "espnEventId": "401937114",
+      "date": "2026-12-10",
+      "home": "GSW",
+      "away": "DEN"
+    },
+    {
+      "espnEventId": "401937115",
+      "date": "2026-12-10",
+      "home": "LAL",
+      "away": "UTA"
+    },
+    {
+      "espnEventId": "401937116",
+      "date": "2026-12-10",
+      "home": "SAC",
+      "away": "MIN"
+    },
+    {
+      "espnEventId": "401937117",
+      "date": "2026-12-10",
+      "home": "LAC",
+      "away": "HOU"
+    },
+    {
+      "espnEventId": "401938680",
+      "date": "2026-12-10",
+      "home": "PHI",
+      "away": "DET"
+    },
+    {
+      "espnEventId": "401938765",
+      "date": "2026-12-10",
+      "home": "DAL",
+      "away": "POR"
     },
     {
       "espnEventId": "401910090",
