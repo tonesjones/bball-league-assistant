@@ -33,9 +33,11 @@ longer exist.
 ## Steps
 
 1. **Time and inputs.** Run `date` and state the local time and day. Take from Tony's message
-   anything only he knows: rest days, minutes limits, injuries, players he won't drop. Read
-   `local/protected.json` if it exists. Don't stop to ask for what is missing; the playbook has
-   defaults and marks them unconfirmed.
+   anything only he knows: rest days, minutes limits, injuries, players he won't drop. Read the
+   protected list from `local/protected.json` if it exists, else from the environment variable
+   `PROTECTED_PLAYERS` (names separated by `;`, with `PROTECTED_NOTE` for drops he'd make only
+   reluctantly). A cloud session keeps no `local/`, so there the variable is the usual source.
+   Don't stop to ask for what is missing; the playbook has defaults and marks them unconfirmed.
    **Cloud session** (no Claude in Chrome tools): skip steps 2 and 3. Run
    `npm run capture:public` and use the folder it prints. It reads the league's public pages
    signed out; nobody signs in. On a Sunday night it saves `matchup-next.txt` itself. FAAB is an
